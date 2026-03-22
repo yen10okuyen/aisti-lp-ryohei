@@ -40,7 +40,7 @@
   ttq._o=ttq._o||{};ttq._o[e]=n||{};
   var s=document.createElement("script");s.type="text/javascript";s.async=!0;s.src=r+"?sdkid="+e+"&lib="+t;
   var a=document.getElementsByTagName("script")[0];a.parentNode.insertBefore(s,a)};
-  ttq.load('TIKTOK_PIXEL_ID');ttq.page();
+  ttq.load('CXXXXXXXXXXXXXXXXX');ttq.page();
   }(window,document,'ttq');
   </script>
   <style>
@@ -223,6 +223,7 @@ window.onerror=function(m,u,l){console.error('Error:',m,u,l);var i=document.getE
 const AREA = '大阪市';
 const PROPERTY_TYPE_DEFAULT = 'マンション';
 const LINE_ADD_URL = 'https://aisti-line-bot.aisti-line.workers.dev/line';
+const STAFF_NAME = 'ryohei';
 
 const SVG_AVATAR='<svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>';
 
@@ -515,7 +516,7 @@ class ChatForm{
     inputArea.style.display='none';
     this.chatArea.style.paddingBottom='140px';
     const isMobile=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-    const sourceParam=this._source?`&source=${encodeURIComponent(this._source)}`:'';const separator=LINE_ADD_URL.includes('?')?'&':'?';const lineUrl=`${LINE_ADD_URL}${separator}ref=${sid}${sourceParam}`;
+    const sourceParam=this._source?`&source=${encodeURIComponent(this._source)}`:'';const staffParam=STAFF_NAME?`&staff=${encodeURIComponent(STAFF_NAME)}`:'';const separator=LINE_ADD_URL.includes('?')?'&':'?';const lineUrl=`${LINE_ADD_URL}${separator}ref=${sid}${sourceParam}${staffParam}`;
     const ctaFixed=document.getElementById('lineCtaFixed');
     const ctaBtn=document.getElementById('lineCtaBtn');
     ctaBtn.href=lineUrl;
